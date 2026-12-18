@@ -1,16 +1,13 @@
 # Linked Lists
 
-Menu-driven C++ implementations of singly linked lists, doubly linked lists, and linked-list merge/split operations.
+Linked list data structures and operations. Each topic has its own folder containing the `.cpp` implementation and a `README.md` with sample output.
 
-## Files
+## Topics
 
-| File | Description | Key Operations / Functions |
+| Topic Folder | File | Description |
 | :--- | :--- | :--- |
-| [singly_linked_list.cpp](./singly_linked_list.cpp) | Singly linked list using `struct node` (`data`, `*next`) | `create()`, `print()`, `count()`, `oe()` (odd/even check), `insF()`, `insA()`, `insL()`, `delF()`, `delA()`, `delL()` |
-| [doubly_linked_list.cpp](./doubly_linked_list.cpp) | Doubly linked list using `struct node` (`data`, `*next`, `*prev`) | `create()`, `print()`, `count()`, `oe()` (odd/even check), `insF()`, `insA()`, `insL()`, `delF()`, `delA()`, `delL()` |
-| [merge_split_linked_list.cpp](./merge_split_linked_list.cpp) | Operations on two singly linked lists (`*M` and `*A`) | `create(int flag)`, `print(int flag)`, `merge()`, `split()` |
-
-## Notes
-
-- These programs use legacy Turbo C++ headers (`<iostream.h>`, `<conio.h>`) along with `clrscr()`, `getch()`, and `void main()`.
-- Memory is allocated with `malloc` and released with `free`.
+| [singly_LL/](./singly_LL/README.md) | [singly_linked_list.cpp](./singly_LL/singly_linked_list.cpp) | Singly linked list (create, insert, delete, count, odd/even) |
+| [doubly_LL/](./doubly_LL/README.md) | [doubly_linked_list.cpp](./doubly_LL/doubly_linked_list.cpp) | Doubly linked list (`prev` and `next` pointers) |
+| [circular_LL/](./circular_LL/README.md) | [circular_linked_list.cpp](./circular_LL/circular_linked_list.cpp) | Circular singly linked list |
+| [merge_split_LL/](./merge_split_LL/README.md) | [merge_split_linked_list.cpp](./merge_split_LL/merge_split_linked_list.cpp) | Merge two lists and split at a position |
+| [reverse_LL/](./reverse_LL/README.md) | [reverse_linked_list.cpp](./reverse_LL/reverse_linked_list.cpp) | Iterative and recursive linked list reversal |

@@ -1,16 +1,13 @@
 # Queues
 
-Menu-driven C++ implementations of array-based and linked-list-based queues.
+Queue variants using arrays and linked lists. Each topic has its own folder containing the `.cpp` implementation and a `README.md` with sample output.
 
-## Files
+## Topics
 
-| File | Description | Key Operations / Functions |
+| Topic Folder | File | Description |
 | :--- | :--- | :--- |
-| [simple_queue.cpp](./simple_queue.cpp) | Simple linear queue using a fixed-size array (`#define n 50`) | `inq()` (insert), `deq()` (delete), `display()`, `update()`, `search()` |
-| [circular_queue.cpp](./circular_queue.cpp) | Circular queue using a fixed-size array (`#define n 10`) | `cinq()` (circular insert), `cdeq()` (circular delete), `display()`, `update()`, `search()` |
-| [queue_linked_list.cpp](./queue_linked_list.cpp) | Queue using a singly linked list (`*F` front, `*R` rear) | `enq()` (enqueue), `deq()` (dequeue), `display()` |
-
-## Notes
-
-- These programs use legacy Turbo C++ headers (`<iostream.h>`, `<conio.h>`) along with `clrscr()`, `getch()`, and `void main()`.
-- `queue_linked_list.cpp` allocates nodes using `new(node)` and frees them with `free(temp)`.
+| [simple_queue/](./simple_queue/README.md) | [simple_queue.cpp](./simple_queue/simple_queue.cpp) | Linear array queue |
+| [circular_queue/](./circular_queue/README.md) | [circular_queue.cpp](./circular_queue/circular_queue.cpp) | Circular array queue |
+| [queue_LL/](./queue_LL/README.md) | [queue_linked_list.cpp](./queue_LL/queue_linked_list.cpp) | Linked-list queue |
+| [deque/](./deque/README.md) | [deque.cpp](./deque/deque.cpp) | Double-ended queue (Deque) |
+| [priority_queue/](./priority_queue/README.md) | [priority_queue.cpp](./priority_queue/priority_queue.cpp) | Priority queue |

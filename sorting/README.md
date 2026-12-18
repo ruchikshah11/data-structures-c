@@ -1,17 +1,16 @@
 # Sorting
 
-C++ implementations of classic sorting algorithms.
+Classic comparison and non-comparison sorting algorithms. Each topic has its own folder containing the `.cpp` implementation and a `README.md` with sample output.
 
-## Files
+## Topics
 
-| File | Description | Key Operations / Functions |
+| Topic Folder | File | Description |
 | :--- | :--- | :--- |
-| [bubble_sort.cpp](./bubble_sort.cpp) | Menu-driven Bubble Sort (`a[50]`) with pass-by-pass output | `setarray()`, `printarray()`, `bubble()` |
-| [insertion_sort.cpp](./insertion_sort.cpp) | Menu-driven Insertion Sort (`a[50]`) with pass-by-pass output | `setarray()`, `printarray()`, `insertion()` |
-| [quick_sort.cpp](./quick_sort.cpp) | Recursive Quick Sort (`#define max 30`) printing sublists and pivot placement | `display()`, `quick()` |
-| [selection_sort.cpp](./selection_sort.cpp) | Menu-driven Selection Sort (`a[50]`) | `setarray()`, `printarray()`, `selection()` |
-| [sorting_algorithms.cpp](./sorting_algorithms.cpp) | Combined menu-driven program (`#define M 10`) with multiple sorting and searching routines | `bsort()` (Bubble), `ssort()` (Selection), `isort()` (Insertion), `msort()` (Merge), `qsort()` (Quick), `Sequential()`, `binary()`, `display()` |
-
-## Notes
-
-- These programs use legacy Turbo C++ headers (`<iostream.h>`, `<conio.h>`) along with `clrscr()`, `getch()`, and `void main()`.
+| [bubble_sort/](./bubble_sort/README.md) | [bubble_sort.cpp](./bubble_sort/bubble_sort.cpp) | Bubble sort with pass output |
+| [insertion_sort/](./insertion_sort/README.md) | [insertion_sort.cpp](./insertion_sort/insertion_sort.cpp) | Insertion sort with pass output |
+| [selection_sort/](./selection_sort/README.md) | [selection_sort.cpp](./selection_sort/selection_sort.cpp) | Selection sort |
+| [quick_sort/](./quick_sort/README.md) | [quick_sort.cpp](./quick_sort/quick_sort.cpp) | Recursive quick sort |
+| [merge_sort/](./merge_sort/README.md) | [merge_sort.cpp](./merge_sort/merge_sort.cpp) | Recursive divide-and-conquer merge sort |
+| [heap_sort/](./heap_sort/README.md) | [heap_sort.cpp](./heap_sort/heap_sort.cpp) | Max-heap sort |
+| [counting_sort/](./counting_sort/README.md) | [counting_sort.cpp](./counting_sort/counting_sort.cpp) | Non-comparison counting sort |
+| [sorting_algorithms/](./sorting_algorithms/README.md) | [sorting_algorithms.cpp](./sorting_algorithms/sorting_algorithms.cpp) | Combined menu-driven sorting & searching |
